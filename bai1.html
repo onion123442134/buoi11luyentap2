@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>20 số trong dãy fibonacci đầu tiên</title>
+</head>
+<body>
+<script>
+    let so1 = 0, so2 = 1;
+    let ketQua = so1 + " " + so2 + " ";
+
+    for (let i = 3; i <= 100; i++) {
+        let soTiepTheo = so1 + so2;
+        ketQua += soTiepTheo + " ";
+        so1 = so2;
+        so2 = soTiepTheo;
+    }
+
+    document.write("Dãy 100 số Fibonacci : " + ketQua);
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>In tam giác vuông</title>
+</head>
+<body>
+<pre id="result"></pre>
+<script>
+    let n = 5;
+    let output = "";
+
+    // Tam giác 1
+    for (let i = 1; i <= n; i++) {
+        for (let j = 1; j <= i; j++) {
+            output += "*";
+        }
+        output += "\n";
+    }
+    output += "\n";
+
+    // Tam giác 2
+    for (let i = n; i >= 1; i--) {
+        for (let j = 1; j <= i; j++) {
+            output += "*";
+        }
+        output += "\n";
+    }
+    output += "\n";
+
+    // Tam giác 3
+    for (let i = 1; i <= n; i++) {
+        for (let k = 1; k <= n - i; k++) {
+            output += " ";
+        }
+        for (let j = 1; j <= i; j++) {
+            output += "*";
+        }
+        output += "\n";
+    }
+    output += "\n";
+
+    // Tam giác 4
+    for (let i = n; i >= 1; i--) {
+        for (let k = 1; k <= n - i; k++) {
+            output += " ";
+        }
+        for (let j = 1; j <= i; j++) {
+            output += "*";
+        }
+        output += "\n";
+    }
+
+    document.getElementById("result").textContent = output;
+</script>
+</body>
+</html>

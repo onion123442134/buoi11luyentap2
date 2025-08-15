@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính lãi ngân hàng</title>
+</head>
+<body>
+<h2>Tính lãi ngân hàng (lãi mẹ đẻ lãi con)</h2>
+
+<label>Số tiền ban đầu (VNĐ): </label>
+<input type="number" id="tienGoc"><br><br>
+
+<label>Số tháng gửi: </label>
+<input type="number" id="soThang"><br><br>
+
+<label>Lãi suất hàng tháng (%): </label>
+<input type="number" id="laiSuat"><br><br>
+
+<button onclick="tinhLai()">Tính</button>
+
+<h3 id="ketQua"></h3>
+
+<script>
+    function tinhLai() {
+        let tienGoc = parseFloat(document.getElementById("tienGoc").value);
+        let soThang = parseInt(document.getElementById("soThang").value);
+        let laiSuat = parseFloat(document.getElementById("laiSuat").value) / 100;
+
+        let soTien = tienGoc;
+        for (let i = 1; i <= soThang; i++) {
+            soTien += soTien * laiSuat;
+        }
+
+        document.getElementById("ketQua").innerHTML =
+            "Số tiền cuối kỳ sau " + soThang + "tháng là: " + soTien + "VNĐ";
+    }
+</script>
+</body>
+</html>
